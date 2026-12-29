@@ -1,24 +1,27 @@
-# README
+# Cars: My First Rails App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A small CRUD app to add, view, edit and delete cars. I built it to learn the basics of Ruby on Rails.
 
-Things you may want to cover:
+## What it covers
 
-* Ruby version
+- RESTful routes and controllers
+- Active Record model with migrations
+- ERB views with shared partials
+- HTML and JSON responses
+- Strong parameters
 
-* System dependencies
+## Tech stack
 
-* Configuration
+Ruby 3.3.8, Rails 7.2, SQLite, Hotwire
 
-* Database creation
+## Run locally
 
-* Database initialization
+```bash
+git clone https://github.com/adarsh045/my_first_rails_app.git
+cd my_first_rails_app
+bundle install
+bin/rails db:setup
+bin/rails server
+```
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Then open http://localhost:3000/cars.
